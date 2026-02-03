@@ -1,0 +1,17 @@
+{
+  "name": "BasePró Performance Analytics",
+  "short_name": "BasePró",
+  "description": "Análise de performance e bioimpedância",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#0088ff",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1041/1041168.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
